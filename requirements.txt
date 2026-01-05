@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+streamlit
+langchain_perplexity
+langchain_core
+python-dotenv
+requests
